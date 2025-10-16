@@ -1,0 +1,37 @@
+* {
+  font-family: "Young Serif";
+}
+
+h1 {
+  font-family: "Outfit";
+}
+
+@layer base {
+  h1,
+  span {
+    font-weight: bolder;
+  }
+
+  h2 {
+    color: #7b284f;
+  }
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: 18px;
+  }
+
+  section {
+    max-width: 640px;
+    margin: 96px auto;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  img {
+    border-radius: 8px;
+    background-color: #f3e6d8;
+    color: #fff5fa #854632 #7b284f;
+  }
+}

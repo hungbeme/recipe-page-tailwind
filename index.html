@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Tailwind CSS</title>
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.google.com/specimen/Young+Serif"
+    />
+    <link rel="stylesheet" href="https://fonts.google.com/specimen/Outfit" />
+    <link rel="stylesheet" href="./tailwind.css" />
+  </head>
+  <body style="font-family: 'Young Serif'" class="bg-pink-100">
+    <section class="mb-15 bg-white">
+      <img
+        src="./image-omelette.jpeg"
+        alt="A white plate containing an omelette Simple Omelette Recipe"
+        class="mb-6"
+      />
+      <div class="px-2">
+        <h1
+          class="text-[29px] text-start leading-tight mb-4 tracking-tighter sm:text-5xl"
+        >
+          Simple Omelette Recipe
+        </h1>
+
+        <p class="text-sm mb-6">
+          An easy and quick dish, perfect for any meal. This classic omelette
+          combines beaten eggs cooked to perfection, optionally filled with your
+          choice of cheese, vegetables, or meats.
+        </p>
+
+        <!-- PREPARATION -->
+        <div class="bg-[#fff5fa] p-3 mb-12">
+          <h2 class="text-lg font-extrabold text-[#7b284e] mb-2">
+            Preparation time
+          </h2>
+          <ul class="text-xs flex flex-col gap-3 list-disc px-5">
+            <li><span>Total:</span> Approximately 10 minutes</li>
+            <li><span>Preparation:</span> 5 minutes</li>
+            <li><span>Cooking:</span> 5 minutes</li>
+          </ul>
+        </div>
+
+        <!-- INGREDIENTS -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-extrabold mb-4">Ingredients</h2>
+
+          <ul class="list-disc px-4 text-sm flex flex-col gap-3">
+            <li>2-3 large eggs</li>
+            <li>Salt, to taste</li>
+            <li>Pepper, to taste</li>
+            <li>1 tablespoon of butter or oil</li>
+            <li>
+              Optional fillings: cheese, diced vegetables, cooked meats, herbs
+            </li>
+          </ul>
+        </div>
+
+        <!-- INSTRUCTION -->
+        <div class="mb-12">
+          <h2 class="text-2xl font-extrabold mb-4">Instructions</h2>
+
+          <ul
+            class="list-decimal list-outside px-4 text-sm flex flex-col gap-3"
+          >
+            <li>
+              <span> Beat the eggs:</span> In a bowl, beat the eggs with a pinch
+              of salt and pepper until they are well mixed. You can add a
+              tablespoon of water or milk for a fluffier texture.
+            </li>
+            <li>
+              <span>Heat the pan:</span>Place a non-stick frying pan over medium
+              heat and add butter or oil.
+            </li>
+            <li>
+              <span> Cook the omelette:</span> Once the butter is melted and
+              bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly
+              coat the surface.
+            </li>
+            <li>
+              <span> Add fillings (optional): </span> When the eggs begin to set
+              at the edges but are still slightly runny in the middle, sprinkle
+              your chosen fillings over one half of the omelette.
+            </li>
+            <li>
+              <span> Fold and serve:</span>As the omelette continues to cook,
+              carefully lift one edge and fold it over the fillings. Let it cook
+              for another minute, then slide it onto a plate.
+            </li>
+            <li>
+              <span> Enjoy:</span>Serve hot, with additional salt and pepper if
+              needed.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold mb-4">Nutrition</h2>
+
+          <p class="text-sm mb-4">
+            The table below shows nutritional values per serving without the
+            additional fillings.
+          </p>
+
+          <table class="align-top table-cell">
+            <tr class="flex gap-5 mb-2">
+              <td>Calories</td>
+              <td class="text-red-900 font-extrabold">277kcal</td>
+            </tr>
+            <tr class="flex gap-5 mb-2">
+              <td>Carbs</td>
+              <td class="text-red-900 font-extrabold">0g</td>
+            </tr>
+            <tr class="flex gap-5 mb-2">
+              <td>Protein</td>
+              <td class="text-red-900 font-extrabold">20g</td>
+            </tr>
+            <tr class="flex gap-5 mb-2">
+              <td>Fat</td>
+              <td class="text-red-900 font-extrabold">22g</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-center text-base leading-tight">
+      Challenge by Frontend Mentor. Coded with Tailwind CSS by Hungbeme Taiwo
+      Samuel.
+    </p>
+  </body>
+</html>
